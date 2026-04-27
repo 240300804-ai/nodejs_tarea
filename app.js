@@ -49,6 +49,6 @@ app.get('/productos', (req, res) => {
 });
 
 // Start the server
-app.listen(port, () => {
-    console.log(`nuestro servidor se esta ejecutando en http://localhost:${port}/clientes viva los gringos`);
+app.listen(PORT, () => {
+    console.log(`nuestro servidor se esta ejecutando en http://localhost:${PORT}/clientes viva los gringos`);
 });
